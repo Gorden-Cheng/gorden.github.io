@@ -1,0 +1,46 @@
+html {
+  font-size: 10px; /* px 表示“像素（pixel）”: 基础字号为 10 像素 */
+  font-family:
+    "Open Sans", sans-serif; /* 这应该是你从 Google Fonts 得到的其余输出。 */
+}
+
+h1 {
+  font-size: 60px;
+  text-align: center;
+}
+
+p,
+li {
+  font-size: 16px;
+  line-height: 2;
+  letter-spacing: 1px;
+}
+
+/* 统一的高级米白色系 */
+html {
+  background-color: #f4eee1; /* 米白底色 */
+}
+
+body {
+  box-sizing: border-box; /* 让 width 包含内边距和边框，宽度计算更可控 */
+  width: min(600px, 90%); /* 随视口宽度变化，最大 600px */
+  margin: 0 auto; /* 第一个值影响元素的上下方向，第二个值影响左右方向 */
+  background-color: #fffbf2; /* 米白卡片 */
+  color: #403b33; /* 正文深灰棕，与米白协调 */
+  padding: 0 20px 20px 20px; /* 上右下左 */
+  border: 5px solid #d8cdb8; /* 柔和米褐边框 */
+}
+
+h1 {
+  margin: 0;
+  padding: 20px 0;
+  color: #7a5c3a; /* 深暖棕，呼应米白 */
+  text-shadow: 2px 2px 4px rgba(122, 92, 58, 0.25);
+}
+
+img {
+  display: block;
+  width: calc(100% - 30px); /* 相对容器宽，左右各留 15px */
+  height: auto; /* 保持照片原始比例，不变形 */
+  margin: 0 auto; /* 水平居中 */
+}
